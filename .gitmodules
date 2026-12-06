@@ -1,0 +1,3 @@
+[submodule "External/VRCalibrationKit"]
+	path = External/VRCalibrationKit
+	url = https://github.com/bssani/VRCalibrationKit.git

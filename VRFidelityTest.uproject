@@ -1,0 +1,17 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.8",
+  "Category": "Virtual Reality",
+  "Description": "Measures how closely a VR vehicle aligned with VRCalibrationKit matches the real vehicle and its CAD data",
+  "Modules": [{"Name": "VRFidelityTest", "Type": "Runtime", "LoadingPhase": "Default"}],
+  "AdditionalPluginDirectories": ["External/VRCalibrationKit/Plugins"],
+  "Plugins": [
+    {"Name": "VRCalibrationKit", "Enabled": true},
+    {"Name": "OpenXR", "Enabled": true},
+    {"Name": "XRBase", "Enabled": true},
+    {"Name": "AndroidFileServer", "Enabled": false},
+    {"Name": "ModelingToolsEditorMode", "Enabled": true, "TargetAllowList": ["Editor"]},
+    {"Name": "PythonScriptPlugin", "Enabled": true, "TargetAllowList": ["Editor"]},
+    {"Name": "EditorScriptingUtilities", "Enabled": true, "TargetAllowList": ["Editor"]}
+  ]
+}
